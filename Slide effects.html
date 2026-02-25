@@ -1,0 +1,25 @@
+<html>
+<head>
+<title>slide effect</title>
+<script src="jquery.js"></script>
+<script>
+$(document).ready(function(){
+$("button").click(function(){
+$("div").slideUp("fast");
+});
+$("#slidedown").click(function(){
+$("div").slideDown("slow");
+});
+$("#toggle").click(function(){
+$("div").slideToggle(1000);
+});
+});
+</script>
+</head>
+<body>
+<div style="background-color:red;height:300px;width:300px;margin-left:400px;margin-top:400px"></div>
+<button style="margin-left:400px;">Slideup</button>
+<button id="slidedown">Slidedown</button>
+<button id="toggle">Slidetoggle</button>
+</body>
+</html>
